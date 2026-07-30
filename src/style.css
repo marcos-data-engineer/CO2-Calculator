@@ -1,0 +1,55 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f7fbff;
+  background: linear-gradient(135deg, #062b3f 0%, #0d4a6c 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #062b3f 0%, #0d4a6c 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #062b3f 0%, #0d4a6c 100%);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #8fd5f3;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+  background-color: #2ec4b6;
+  border-color: #2ec4b6;
+}
+
+.btn-primary:hover {
+  background-color: #24a99b;
+  border-color: #24a99b;
+}
