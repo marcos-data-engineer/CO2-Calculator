@@ -1,3 +1,15 @@
 node_modules/
 dist/
 .vite/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.clinerules
+doc.txt
+setup_notebook.txt
+.env
+.env.*
+*.log
+*.swp
+*~
